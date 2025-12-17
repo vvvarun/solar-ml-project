@@ -1,0 +1,21 @@
+# venv
+.venv/
+venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# secrets / keys
+*.pem
+*.key
+*.env
+
+# mlflow artifacts + db/logs
+mlruns/
+mlflow.db
+*.log
+
+# OS/editor
+.DS_Store
+.vscode/
